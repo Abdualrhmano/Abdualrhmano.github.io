@@ -1,20 +1,24 @@
-# Abdulrahman — Project Portfolio
+# Abdulrahman — Software & AI Portfolio
 
-This repository hosts the public GitHub Pages portfolio for selected software and AI projects.
+This repository contains the source for the public GitHub Pages portfolio.
 
-## Public projects
+## Portfolio site
 
-- [Local Search Engine](https://github.com/Abdualrhmano/-local-search-engine): FastAPI crawler and Meilisearch-based local indexing prototype.
-- [Dominoes](https://github.com/Abdualrhmano/Dominoes): browser-based Arabic dominoes game with a JavaScript game engine and local AI behavior.
-- [AI Experiment Tracker](https://github.com/Abdualrhmano/AI-Experiment-Tracker): compact XGBoost and MLflow experiment-tracking example.
-- [Secure AI MLOps Pipeline](https://github.com/Abdualrhmano/Secure-AI-MLOps-Pipeline): PySpark data-cleaning and MLflow model-training prototype.
-- [Language Translation Tool](https://github.com/Abdualrhmano/-CodeAlpha_Language_Translation_Tool): Streamlit text-translation and text-to-speech demo.
-- [FAQ Chatbot](https://github.com/Abdualrhmano/CodeAlpha_FAQ_Chatbot): Streamlit FAQ retrieval demo using TF-IDF and cosine similarity.
-- [Business Planning](https://github.com/Abdualrhmano/Business-Management-and-Supplier-): Arabic-first business-plan generator prototype.
+The landing page is `index.html`. It presents selected public projects across:
 
-## Portfolio status
+- AI, machine learning, and data-processing experiments.
+- Software applications and interactive browser projects.
+- News intelligence and automation workflows.
 
-The portfolio lists public repositories only. Individual project READMEs describe each project's actual scope, prerequisites, current limitations, and licensing status. A linked repository should not be interpreted as a claim of production readiness.
+The page is a static HTML/CSS site with no build step or runtime dependencies. The repository keeps its existing custom-domain configuration in `CNAME`.
+
+## Publishing
+
+GitHub Pages must be enabled for this repository with the publishing source set to the `main` branch and the repository root. The `index.html` file is the site entry point. The domain's DNS and HTTPS status should be verified in GitHub Pages settings after publishing.
+
+## Project status
+
+Portfolio entries link to public repositories only. Several linked projects are prototypes or workflow definitions, not production services. Each repository README is the source of truth for implementation scope, installation, limitations, and licensing.
 
 ## Contact
 
@@ -22,4 +26,4 @@ For collaboration and technical discussion, use the public GitHub profile and re
 
 ## License
 
-The portfolio page and each linked project have their own licensing status; consult the corresponding repository before reusing any content.
+No license file is currently present. Portfolio content and linked repositories may have different licensing terms; check each repository before reuse.
