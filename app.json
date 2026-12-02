@@ -1,0 +1,13 @@
+{
+  "name": "WorldPulse AI",
+  "description": "Automated multilingual news platform",
+  "stack": "heroku-24",
+  "addons": [{ "plan": "heroku-postgresql:essential-0" }],
+  "env": {
+    "NEXT_PUBLIC_SITE_URL": { "description": "Public site URL, no trailing slash", "required": true },
+    "SITE_URL": { "description": "Public site URL, no trailing slash", "required": true },
+    "ADMIN_SETUP_TOKEN": { "description": "Protects first-admin setup", "generator": "secret" },
+    "CRON_SECRET": { "description": "Bearer secret for /api/cron/run", "generator": "secret" },
+    "INTERNAL_SCHEDULER": { "value": "on" }
+  }
+}
